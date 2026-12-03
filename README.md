@@ -11,36 +11,59 @@ To create a 3D model from given orthographic projection.
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
 ## PROCEDURE:
-1.	Open new file and then select sketch icon.
-2.	Select the plane for sketching. 
-3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch.
+Open the design workspace for your part.
+Set the unit system to millimeters in document settings.
+<img width="893" height="557" alt="WhatsApp Image 2026-11-25 at 12 28 46 PM" src="https://github.com/user-attachments/assets/ccd8e995-8191-4836-a28c-0db13e420e74" />
 
-![image](https://user-images.githubusercontent.com/113594316/198551199-8d9b7f6c-6ea7-4d59-8e8c-173f2b5e088f.png)
+Save the file first so it links cleanly to your drawing.
+Start a 2D sketch on your chosen base plane.
+Draw the clevis body extending 52 mm from the back reference.
+Add the rounded end with a radius of 16 mm.
+Apply dimensions to lock the clevis profile.
+Extrude the clevis profile to a total depth of 40 mm.
+<img width="942" height="671" alt="WhatsApp Image 2026-11-25 at 12 28 50 PM" src="https://github.com/user-attachments/assets/9bb55c0d-6743-4daf-8e06-245e757e3c13" />
 
-4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
 
-![image](https://user-images.githubusercontent.com/113594316/198551220-c7aa6694-4427-48e2-9d91-cd7e9615d651.png)
+Start a sketch to cut the 18 mm center slot through the front end.
+Verify that two side ears of 11 mm thickness remain.
+Select the back face and sketch a circle of diameter 18 mm.
+Extrude that circle outward by 32 mm to form the shaft or boss.
+Cut the 18 mm hole through the shaft or boss as shown in the views.
+<img width="788" height="686" alt="WhatsApp Image 2026-11-25 at 12 28 53 PM" src="https://github.com/user-attachments/assets/0115298f-647c-4292-8a64-73b284942602" />
 
-5.	Use inspect feature to measure the dimensions of sketch.
+Sketch a circle of diameter 16 mm centered on the rounded end of an ear.
+Cut that 16 mm hole all the way through both ears.
+Use measure or section analysis to check all dimensions.
+Save the 3D model so updates carry over to the drawing.
 
-![image](https://user-images.githubusercontent.com/113594316/198551270-45875855-43a7-4471-af35-bd10cd9dd153.png)
 
-6.	After finishing the sketch use finish sketch option to finalize the sketch.
+Open the drawing workspace linked to your 3D model.
+Check sheet settings for paper size and drawing scale.
+Confirm the projection angle matches your lab standard.
+Place the base view on the sheet.
+Project the front, top, and side views in their proper positions.
+Place an isometric view in an open area on the sheet.
+Add center marks to all circles and arcs.
+Add centerlines to holes, slots, and cylindrical features.
+Add the 52 mm length dimension for the clevis body.
+Add the 32 mm length dimension for the shaft or boss.
+Add the 18 mm slot width and the two 11 mm wall thicknesses.
+Add the 40 mm width, 32 mm height, and 11 mm offset dimension.
+Add radial and diameter callouts for R16, 16 mm, and 18 mm features.
+Drag dimension text and extension lines so nothing overlaps.
+Check that hidden lines clearly show hidden edges and holes.
+Check the title block details and confirm sheet numbering shows 1/1.
+Save the drawing and export it in the required file format.
+<img width="1917" height="1017" alt="Screenshot 2026-11-25 111544" src="https://github.com/user-attachments/assets/5819d25c-a9f3-4475-b4a3-c3b7b3a81ca6" />
 
-![image](https://user-images.githubusercontent.com/113594316/198551309-8d7ac6c8-6740-479f-8186-195c89823fda.png)
 
-7.	Use extrude option to convert 3D model from sketch
 
-![image](https://user-images.githubusercontent.com/113594316/198551340-fe1f3b48-df79-44ef-a4ae-ff1cd22503ea.png)
 
-8.	After finishing the model convert to drawing sheet per  ISO standard.
-
-![image](https://user-images.githubusercontent.com/113594316/198551370-54509915-ec69-4862-9c17-156d61a83b11.png)
-
-## INPUT:
-![image](https://user-images.githubusercontent.com/113594316/198551872-276f8b80-bea8-4d4a-b2e8-bfdcd1e9d3cc.png)
 
 ## OUTPUT:
+
+<img width="1917" height="1020" alt="Screenshot 2026-11-25 111523" src="https://github.com/user-attachments/assets/40b4825b-f6be-428b-a5d0-12619562edd2" />
+
 
 ## RESULT:
 Thus, 3D model is created from orthographic projection.
